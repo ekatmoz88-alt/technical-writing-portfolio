@@ -30,6 +30,7 @@ jobs:
         run: |
           mkdir -p _site/docs _site/openapi _site/case-studies
           cp site/index.html _site/index.html
+          cp site/api-reference.html _site/api-reference.html
           cp -R site/enterprise-documentation _site/enterprise-documentation
           cp -R docs/. _site/docs/
           cp -R openapi/. _site/openapi/
