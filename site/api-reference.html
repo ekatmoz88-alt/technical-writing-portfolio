@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive OpenAPI 3.1 reference for the sample Orders API in the Technical Writing Portfolio.">
+<title>Orders API Reference — Technical Writing Portfolio</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#37474f;font:14px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:#0759c7;text-underline-offset:3px}
+a:hover{color:#003f91}
+a:focus-visible,button:focus-visible{outline:3px solid #0759c7;outline-offset:4px}
+.portfolio-topbar{position:sticky;top:0;z-index:30;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:#37474f;color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.portfolio-topbar a{color:#fff;font-size:12px}
+.portfolio-brand{font-size:13px;font-weight:650;color:#fff;text-decoration:none}
+.portfolio-layout{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1440px;margin:0 auto}
+.portfolio-sidebar{position:sticky;top:48px;align-self:start;height:calc(100vh - 48px);overflow:auto;padding:24px 16px 32px 20px;background:#f5f7f8;border-right:1px solid #e0e0e0}
+.portfolio-sidebar p{margin:0 0 10px;color:#607d8b;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.portfolio-sidebar nav{display:grid;gap:3px}
+.portfolio-sidebar nav a{display:block;padding:6px 9px;border-radius:2px;color:#455a64;font-size:12px;text-decoration:none}
+.portfolio-sidebar nav a:hover,.portfolio-sidebar nav a[aria-current=page]{background:#e8eef0;color:#263238}
+main{min-width:0;width:100%;max-width:1120px;padding:32px 40px 64px}
+.eyebrow{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#0759c7;font-weight:700}
+h1{font-size:clamp(25px,2.4vw,30px);line-height:1.25;font-weight:400;color:#263238;margin:8px 0}
+h2{font-size:19px;font-weight:400;color:#263238;margin:28px 0 8px}
+p{color:#37474f;margin:8px 0}
+.hero{padding:0 0 22px;border-bottom:1px solid #e0e0e0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.actions a{display:inline-block;padding:7px 11px;border:1px solid #cbd8e5;border-radius:2px;color:#0759c7;text-decoration:none;font-size:12px}
+.actions a.primary{background:#0759c7;border-color:#0759c7;color:#fff}
+.notice{margin:18px 0 20px;padding:12px 14px;background:#fafafa;border:1px solid #e0e0e0;border-left:3px solid #7ba6df;color:#526174}
+#redoc-container{min-width:0;border:1px solid #e0e0e0;background:#fff}
+#redoc-status{padding:18px;color:#607d8b;font-size:13px}
+footer{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0e0;color:#607d8b;font-size:12px}
+@media(max-width:760px){.portfolio-layout{grid-template-columns:1fr}.portfolio-sidebar{position:static;height:auto;overflow:visible;padding:10px 18px;border-right:0;border-bottom:1px solid #e0e0e0}.portfolio-sidebar nav{display:flex;flex-wrap:wrap;gap:3px 8px}.portfolio-sidebar nav a{padding:4px 6px}main{padding:24px 20px 48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<script src="https://cdn.redoc.ly/redoc/latest/bundles/redoc.standalone.js"></script>
+</head>
+<body>
+<header class="portfolio-topbar"><a class="portfolio-brand" href="./">Technical Writing Portfolio</a><a href="https://github.com/ekatmoz88-alt/technical-writing-portfolio">GitHub repository ↗</a></header>
+<div class="portfolio-layout">
+<aside class="portfolio-sidebar"><p>Documentation</p><nav>
+<a href="./api-reference.html" aria-current="page">Interactive API reference</a>
+<a href="./openapi/openapi.yaml">OpenAPI YAML</a>
+<a href="./docs/api-reference.md">API reference source</a>
+<a href="./docs/developer-guide.md">Developer guide</a>
+<a href="./docs/error-handling.md">Error handling</a>
+<a href="./docs/webhooks.md">Webhooks</a>
+<a href="./docs/documentation-workflow.md">Documentation workflow</a>
+<a href="./docs/testing-api-documentation.md">QA checklist</a>
+<a href="./enterprise-documentation/index.html">Enterprise documentation</a>
+<a href="./">Portfolio overview</a>
+</nav></aside>
+<main id="main">
+<section class="hero"><div class="eyebrow">OpenAPI 3.1 · REST API · Docs-as-Code</div><h1>Orders API — Interactive Reference</h1>
+<p>Explore endpoints, parameters, request and response schemas, authentication requirements, reusable components and webhook events. This reference is rendered directly from the OpenAPI specification maintained in this repository.</p>
+<div class="actions"><a class="primary" href="./openapi/openapi.yaml">View raw OpenAPI YAML ↗</a><a href="https://github.com/ekatmoz88-alt/technical-writing-portfolio/blob/main/openapi/openapi.yaml">View source on GitHub ↗</a></div>
+</section>
+<div class="notice"><strong>Sample API:</strong> This is a documentation portfolio example, not a live service. The <code>api.example.com</code> and <code>api.sandbox.example.com</code> server addresses are placeholders. Do not send real requests or credentials to them.</div>
+<h2>API specification</h2>
+<div id="redoc-container"><div id="redoc-status">Loading the OpenAPI reference…</div></div>
+<footer>Technical Writing Portfolio · OpenAPI 3.1 · <a href="./">Portfolio overview</a> · <a href="https://github.com/ekatmoz88-alt/technical-writing-portfolio">Source repository</a></footer>
+</main>
+</div>
+<script>
+(function(){
+ const status=document.getElementById("redoc-status");
+ if(!window.Redoc){status.textContent="The interactive reference could not be loaded. Open the raw OpenAPI YAML instead.";return;}
+ Redoc.init("./openapi/openapi.yaml",{
+  scrollYOffset:48,
+  hideDownloadButton:false,
+  disableSearch:false,
+  nativeScrollbars:true,
+  theme:{
+   colors:{
+    primary:{main:"#0759c7"},
+    success:{main:"#237a57"},
+    text:{primary:"#263238",secondary:"#526174"},
+    border:{dark:"#d5dde5",light:"#e8edf2"},
+    http:{get:"#237a57",post:"#0759c7",put:"#9a6700",delete:"#b42318",patch:"#6941c6"}
+   },
+   typography:{
+    fontFamily:'Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif',
+    fontSize:"13px",
+    lineHeight:"1.6em",
+    headings:{fontFamily:'Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif',fontWeight:"500"},
+    code:{fontFamily:'"SFMono-Regular",Consolas,"Liberation Mono",monospace',fontSize:"12px"}
+   },
+   sidebar:{backgroundColor:"#f5f7f8",textColor:"#455a64",activeTextColor:"#0759c7",width:"260px"},
+   rightPanel:{backgroundColor:"#f7f9fb",textColor:"#263238"},
+   codeBlock:{backgroundColor:"#f5f7f8"},
+   schema:{nestedBackground:"#fbfcfd",linesColor:"#d8e3f0"}
+  }
+ },document.getElementById("redoc-container"),function(error){
+  if(error){status.textContent="Could not render the specification. You can still open the raw OpenAPI YAML.";return;}
+  if(status.isConnected)status.remove();
+ });
+})();
+</script>
+</body>
+</html>
