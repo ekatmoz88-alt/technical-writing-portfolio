@@ -59,7 +59,7 @@ The deployed Supabase Orders API is a separate implementation documented in [API
 
 **Kate Motsar** — Senior Technical Writer | API & Enterprise Documentation | Docs-as-Code
 
-[GitHub profile](https://github.com/ekatmoz88-alt) · [LinkedIn](https://www.linkedin.com/in/ekatmoz88/)
+[GitHub profile](https://github.com/ekatmoz88-alt) · [LinkedIn](https://www.linkedin.com/in/kate-motsar-b56974267/)
 
 ## Tags
 
