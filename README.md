@@ -4,11 +4,11 @@
 
 # Technical Writing Portfolio
 
-**Enterprise API & Software Architecture Documentation · OpenAPI 3.1 · Docs-as-Code · EN/RU**
+**Software Documentation Analysis · API & Software Architecture Documentation · OpenAPI 3.1 · Docs-as-Code · EN/RU**
 
 ## Overview
 
-A senior-level technical writing portfolio demonstrating API documentation architecture, developer experience, documentation quality practices, and enterprise software architecture case studies.
+A technical writing portfolio demonstrating API documentation architecture, developer experience, documentation quality practices, and selected software architecture case studies. It presents a source-aware documentation approach: inspect available technical artifacts, compare documentation with contracts and implementation evidence where available, identify gaps, and maintain structured Markdown documentation.
 
 The Orders API documentation set in this repository is built around an independent sample API contract. It demonstrates how to design and maintain a coherent documentation set — from OpenAPI 3.1 and API reference to developer onboarding, error handling, and webhook workflows. It is not the documentation of the deployed Supabase Orders API in [API Documentation Portfolio V2](https://github.com/ekatmoz88-alt/api-docs-portfolio-v2).
 
@@ -22,6 +22,8 @@ The Orders API documentation set in this repository is built around an independe
 - Developer onboarding guides and integration workflows.
 - Docs-as-Code workflows using Markdown and Git.
 - Documentation review, validation, and QA checklists.
+- Analysis of available source artifacts and contracts to identify documentation gaps and inconsistencies.
+- Markdown documentation refactoring and maintenance within a Docs-as-Code workflow.
 - English/Russian portfolio navigation and content structure.
 - Enterprise architecture case studies and C4 / UML / BPMN-related materials, with explicit evidence boundaries.
 
@@ -57,7 +59,7 @@ The deployed Supabase Orders API is a separate implementation documented in [API
 
 ## Author
 
-**Kate Motsar** — Senior Technical Writer | API & Enterprise Documentation | Docs-as-Code
+**Kate Motsar** — Technical Writer | Software Documentation Analyst | API & Enterprise Documentation | Docs-as-Code
 
 [GitHub profile](https://github.com/ekatmoz88-alt) · [LinkedIn](https://www.linkedin.com/in/kate-motsar-b56974267/)
 
