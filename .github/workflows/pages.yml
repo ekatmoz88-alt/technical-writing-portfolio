@@ -15,17 +15,10 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-24.04
-    permissions:
-      pages: write
-      id-token: write
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/configure-pages@v6
       - name: Prepare website
         run: |
           mkdir -p _site/docs _site/openapi _site/case-studies
@@ -38,5 +31,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/configure-pages@v6
       - id: deployment
         uses: actions/deploy-pages@v5
