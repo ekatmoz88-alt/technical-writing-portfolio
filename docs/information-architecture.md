@@ -9,7 +9,7 @@
 1. **Overview & Concepts**: Business context, auth flows, glossary.
 2. **Quickstart / Getting Started**: 5-minute setup (keys, base URL, first cURL).
 3. **Guides / How-to's**: Task-oriented (e.g., "Create an Order", "Handle Webhooks").
-4. **API Reference**: Auto-generated/structured endpoints, params, schemas, status codes.
+4. **API Reference**: Structured endpoint descriptions, parameters, schemas, and status codes, maintained against the OpenAPI contract.
 5. **Support & Extras**: Error codes, changelog, SDKs/libraries, FAQ.
 
 ## 3. Navigation & Findability
@@ -25,5 +25,5 @@
 ## 5. Maintenance
 - Versioning via Git branches/tags.
 - Changelog reflects spec changes.
-- CI checks (link checks, OpenAPI linting) prevent broken docs.
+- Automated CI checks such as link checking and OpenAPI linting can prevent broken docs when configured. In this repository, the current GitHub Actions workflow only builds and publishes the static site; it does not run these validation checks.
 

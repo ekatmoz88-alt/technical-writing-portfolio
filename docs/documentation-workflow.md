@@ -11,10 +11,14 @@
 - PR with diff preview.
 - Checklist: accuracy (spec match), clarity, links, examples.
 
-## 4. Validation (CI mindset)
-- OpenAPI lint (Stoplight/Spectral rules).
+## 4. Validation checklist (proposed process)
+- OpenAPI lint (for example, Stoplight/Spectral rules).
 - Link checker.
 - Spell-check (EN/RU).
+
+## Current automation status
+
+The validation items above are a recommended process checklist; they are not configured as automated checks in this repository. The current `.github/workflows/pages.yml` workflow copies the site and documentation files, uploads a GitHub Pages artifact, and deploys it. It does not run OpenAPI linting, link checking, or spell-checking.
 
 ## 5. Publish
 - Merge to `main` → deploy to GitHub Pages / static site.

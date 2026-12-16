@@ -10,8 +10,9 @@ info:
     workflow, structure and artifacts are the subject of the portfolio,
     not a live product.
 
-    The spec is the single source of truth: the API reference, error model
-    and webhook documentation are all generated from it.
+    The OpenAPI contract is the source of truth. The API reference, error model,
+    and webhook guide are maintained against it; no automatic documentation
+    generator is configured in this repository.
   contact:
     name: API Documentation
     url: https://github.com/ekatmoz88-alt/technical-writing-portfolio
