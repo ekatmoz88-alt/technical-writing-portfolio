@@ -27,7 +27,9 @@ jobs:
           cp site/api-reference.html _site/api-reference.html
           cp -R site/enterprise-documentation _site/enterprise-documentation
           cp -R docs/. _site/docs/
+          cp site/docs/index.html _site/docs/index.html
           cp -R openapi/. _site/openapi/
+          touch _site/.nojekyll
           cp -R case-studies/. _site/case-studies/
       - uses: actions/upload-pages-artifact@v5
         with:
