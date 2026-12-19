@@ -1,0 +1,20 @@
+- [Documentation home](/)
+- **API documentation**
+  - [API Reference](api-reference)
+  - [Developer Guide](developer-guide)
+  - [Error Handling](error-handling)
+  - [Webhooks](webhooks)
+  - [OpenAPI contract](../openapi/openapi.yaml)
+  - [Interactive Redoc reference](../openapi/)
+- **Documentation engineering**
+  - [Information Architecture](information-architecture)
+  - [Documentation Workflow](documentation-workflow)
+  - [QA Checklist](testing-api-documentation)
+  - [Changelog](changelog)
+- **Architecture**
+  - [Enterprise Documentation](enterprise-documentation/README)
+  - [Enterprise Documentation (RU)](enterprise-documentation/README.ru)
+  - [Diagram source index](enterprise-documentation/diagrams/README)
+- **Portfolio**
+  - [Portfolio overview](../index.html)
+  - [GitHub repository](https://github.com/ekatmoz88-alt/technical-writing-portfolio)
