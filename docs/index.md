@@ -26,8 +26,8 @@ This portal renders the repository's Markdown documentation as readable web page
 
 ## About this portfolio
 
-- [English portfolio overview](../README.md)
-- [Русская версия портфолио](../README.ru.md)
+- [English portfolio overview](https://github.com/ekatmoz88-alt/technical-writing-portfolio/blob/main/README.md)
+- [Русская версия портфолио](https://github.com/ekatmoz88-alt/technical-writing-portfolio/blob/main/README.ru.md)
 - [Interactive portfolio website](../index.html)
 - [GitHub repository](https://github.com/ekatmoz88-alt/technical-writing-portfolio)
 
