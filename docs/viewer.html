@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical Writing Portfolio — Documentation</title>
+<link rel="stylesheet" href="https://fonts.https://googleapis.com">
+<style>body{font-family:"Inter",sans-serif;background:#f8fafc;color:#0f172a;margin:0;line-height:1.65}
+header{background:#0f172a;color:#fff;padding:14px 28px;display:flex;justify-content:space-between;align-items:center}
+header a{color:#93c5fd;text-decoration:none;font-weight:600;font-size:.9rem}
+.wrap{max-width:1180px;margin:24px auto;padding:0 20px;display:grid;grid-template-columns:250px 1fr;gap:24px;align-items:start}
+nav{background:#f1f5f9;border:1px solid #cbd5e1;border-radius:12px;padding:14px;position:sticky;top:20px}
+nav a{display:block;padding:7px 10px;border-radius:8px;color:#334155;text-decoration:none;font-size:.86rem;font-weight:500;margin:2px 0}
+nav a:hover,nav a.act{background:#ffffff;color:#1d4ed8;font-weight:600;box-shadow:0 1px 2px rgba(15,23,42,.06)}
+article{background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:28px 32px;box-shadow:0 1px 3px rgba(15,23,42,.04);min-width:0}
+h1{margin-top:0;font-size:1.75rem;border-bottom:1px solid #e2e8f0;padding-bottom:10px}
+h2{margin-top:28px;font-size:1.3rem;border-bottom:1px solid #f1f5f9;padding-bottom:6px}
+blockquote{margin:14px 0;padding:10px 14px;background:#f1f5f9;border-left:4px solid #2563eb;border-radius:6px;color:#334155}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.86rem}
+th{background:#f1f5f9;text-align:left;padding:9px 12px;border:1px solid #cbd5e1}
+td{padding:8px 12px;border:1px solid #e2e8f0}
+code{font-family:"JetBrains Mono",monospace;background:#f1f5f9;padding:2px 5px;border-radius:4px;font-size:.84em;color:#1d4ed8}
+pre{background:#0f172a;color:#e2e8f0;padding:14px 16px;border-radius:8px;overflow:auto}
+pre code{background:none;color:inherit;padding:0}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}</style></head>
+<body><header><b>Technical Writing Portfolio · Docs</b><a href="../index.html">← Back to Portfolio</a></header>
+<div class="wrap"><nav id="nav"></nav><article id="out">Loading...</article></div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+const pages=[["api-reference.md","API Reference"],["developer-guide.md","Developer Guide"],["error-handling.md","Error Handling"],["webhooks.md","Webhooks"],["documentation-workflow.md","Documentation Workflow"],["testing-api-documentation.md","QA Checklist"],["enterprise-documentation/README.md","Enterprise Docs (EN)"],["enterprise-documentation/README.ru.md","Enterprise Docs (RU)"]];
+const f=new URLSearchParams(location.search).get("file")||"api-reference.md";
+document.getElementById("nav").innerHTML=pages.map(([p,t])=>`<a class="${p===f?"act":""}" href="?file=${p}">${t}</a>`).join("")+`<hr style="border:0;border-top:1px solid #cbd5e1;margin:8px 0"><a href="../openapi/">Interactive Redoc ↗</a>`;
+fetch(f).then(r=>r.text()).then(md=>{document.getElementById("out").innerHTML=marked.parse(md);document.querySelectorAll("#out a").forEach(a=>{const h=a.getAttribute("href");if(h&&h.endsWith(".md")&&!h.startsWith("http"))a.href="?file="+h;});});
+</script></body></html>
