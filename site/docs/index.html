@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rendered technical writing portfolio documentation: API guides, OpenAPI, documentation workflow and architecture case studies.">
+  <title>Documentation — Technical Writing Portfolio</title>
+  <meta name="theme-color" content="#0759c7">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #0759c7;
+      --sidebar-width: 280px;
+      --content-max-width: 960px;
+    }
+    body { color: #263238; }
+    .app-name-link img { max-width: 180px; }
+    .sidebar { border-right: 1px solid #d8e3f0; }
+    .sidebar-nav > ul > li > a { font-weight: 600; }
+    .markdown-section { padding: 32px 40px; }
+    .markdown-section h1, .markdown-section h2, .markdown-section h3 {
+      color: #172b4d;
+      font-weight: 600;
+    }
+    .markdown-section a { color: #0759c7; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section code { color: #174a86; }
+    .markdown-section blockquote { border-left-color: #0759c7; }
+    @media (max-width: 768px) {
+      .markdown-section { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">Loading documentation…</div>
+  <script>
+    window.$docsify = {
+      name: 'Technical Writing Portfolio',
+      repo: 'https://github.com/ekatmoz88-alt/technical-writing-portfolio',
+      homepage: 'index.md',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      relativePath: true,
+      routerMode: 'hash',
+      alias: {
+        '/.*/_sidebar.md': '/_sidebar.md'
+      },
+      search: {
+        maxAge: 86400000,
+        paths: 'auto',
+        placeholder: 'Search documentation',
+        noData: 'No matching pages',
+        depth: 3
+      },
+      themeColor: '#0759c7',
+      notFoundPage: true
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
+</body>
+</html>
